@@ -1,0 +1,10 @@
+name: ara4633
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Sewing & Textiles Guide — Interactive maker sewing & textiles guide with educational guidance, myths and truths and FAQs (ARA 4633, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4633:
+    main: src/main.cr
